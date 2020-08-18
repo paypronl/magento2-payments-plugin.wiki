@@ -69,6 +69,7 @@ Make sure you have increase SWAP memory in _DOCKER -> PREFERENCES_ from **1.5GB*
 - Filling your Shipping Address
 - Next you will see the **Payment Method** page, select **iDEAL** and your bank issuer, click **Place Order**
 - The payment should be successful
+- For local machine testing, we can also set `public static $apiUrl = 'http://localhost:3000/post_api';` in `vendor/paypro/paypro-php-v1/lib/PayPro.php`. (make sure you have also fill in the API key from your local machine)
 
 ### Troubleshooting ###
 -  Permission issue with `generated` directory: if you got an error regarding to the permission of `generated` folder after executing `setup:upgrade` command, please execute the command below:
