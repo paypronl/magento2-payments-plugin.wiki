@@ -88,3 +88,7 @@ Make sure you have increase SWAP memory in _DOCKER -> PREFERENCES_ from **1.5GB*
 - Reference
   - https://marketplace.magento.com/media/catalog/product/mollie-magento2-1-12-2-ce/user_guides.pdf
   - https://marketplace.magento.com/media/catalog/product/stripe-stripe-payments-1-9-2-ce/installation_guides.pdf
+
+
+### Mac OSX Setup ###
+- MAMP https://www.mageplaza.com/devdocs/how-install-magento-2-mac-osx.html
