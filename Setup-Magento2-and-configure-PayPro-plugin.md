@@ -39,17 +39,15 @@ Make sure you have increase SWAP memory in _DOCKER -> PREFERENCES_ from **1.5GB*
   ```
 - Create folder
   ```
-  mkdir -p /var/www/html/app/code/Magento/PayProPaymentGateway
+  mkdir -p /var/www/html/app/code/PayPro/PaymentGateway
   ```
-- Put your prepared zip file in `/var/www/html/app/code/Magento/PayProPaymentGateway`
+- Put your prepared zip file in `/var/www/html/app/code/PayPro/PaymentGateway`
 - Extract the zip file
   ```
   unzip magento2-payments-plugin.zip
   ```
 - Install plugin
   ```
-  cd /var/www/html
-  composer require paypro/paypro-php-v1
   bin/magento setup:upgrade
   ```
 - Clean cache and reindex (not sure if it is required)
