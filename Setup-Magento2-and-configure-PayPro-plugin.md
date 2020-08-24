@@ -84,7 +84,7 @@ Make sure you have increase SWAP memory in _DOCKER -> PREFERENCES_ from **1.5GB*
    ```
 
 ### User Guide ###
-- Google Doc: https://docs.google.com/document/d/1PD82NUYazXZs0a-CbB0CL5lz2tm270AJVhAInfocYmQ/edit#heading=h.agnfwqnksz99
+- https://drive.google.com/file/d/1xcdogbj5nukG9IMIxkqch0_MIpdFYe9A/view?usp=sharing
 - Reference
   - https://marketplace.magento.com/media/catalog/product/mollie-magento2-1-12-2-ce/user_guides.pdf
   - https://marketplace.magento.com/media/catalog/product/stripe-stripe-payments-1-9-2-ce/installation_guides.pdf
